@@ -1,6 +1,6 @@
 # Theo Coates
 
-**Engineering Mathematics · Robotics & autonomy · AI-assisted research**
+**Engineering Mathematics · Robotics & Space · AI is my friend**
 
 I'm an Engineering Mathematics student at the University of Bristol. I'm interested in the point where mathematics becomes something you can build, simulate and test, particularly autonomous systems and space robotics.
 
