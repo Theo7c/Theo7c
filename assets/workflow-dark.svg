@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="215" viewBox="0 0 1100 215" role="img">
+<title>Model, simulate, verify</title>
+<rect x="1" y="1" width="1098" height="213" rx="16" fill="#101820" stroke="#293e48" stroke-width="2"/>
+<g stroke="#293e48" stroke-width="1">
+<path d="M44 40H1056 M44 164H1056 M360 40V164 M740 40V164"/>
+<path d="M80 58V142 M110 58V142 M140 58V142 M170 58V142 M200 58V142 M230 58V142 M260 58V142 M290 58V142 M320 58V142 M66 78H334 M66 100H334 M66 122H334"/>
+</g>
+<g fill="none" stroke="#90aab5" stroke-width="1.4"><path d="M66 100H334 M200 55V145"/><path d="M393 126C465 65 540 152 609 85S680 65 707 75" stroke-dasharray="4 5"/></g>
+<path d="M76 126C106 133 129 113 150 88S198 59 221 88 272 139 324 105" stroke="#52cfce" stroke-width="3" fill="none"/>
+<path d="M405 129C464 76 505 65 548 102S620 154 703 74" stroke="#52cfce" stroke-width="3" fill="none"/>
+<g fill="#f4bd67" stroke="#101820" stroke-width="2"><circle cx="405" cy="129" r="5"/><circle cx="548" cy="102" r="5"/><circle cx="703" cy="74" r="5"/></g>
+<path d="M385 100H373 M717 100H729" stroke="#f4bd67" stroke-width="2" stroke-linecap="round"/>
+<g fill="none" stroke="#90aab5" stroke-width="2"><path d="M795 101H836L881 67H939L987 101M836 101L881 135H939L987 101M987 101H1040"/></g>
+<g fill="#101820" stroke="#52cfce" stroke-width="2"><circle cx="795" cy="101" r="7"/><circle cx="836" cy="101" r="7"/><circle cx="881" cy="67" r="7"/><circle cx="881" cy="135" r="7"/><circle cx="939" cy="67" r="7"/><circle cx="939" cy="135" r="7"/><circle cx="987" cy="101" r="7"/></g>
+<circle cx="1040" cy="101" r="16" fill="#52cfce"/><path d="M1032 101l5 5 11-12" stroke="#101820" stroke-width="3" fill="none" stroke-linecap="round"/>
+<g font-family="ui-monospace,Consolas,monospace" font-size="14" letter-spacing="2" fill="#e1ecf0"><text x="44" y="29">01 MODEL</text><text x="393" y="29">02 SIMULATE</text><text x="769" y="29">03 VERIFY</text></g>
+<g font-family="ui-monospace,Consolas,monospace" font-size="12" fill="#90aab5"><text x="44" y="190">equations &amp; assumptions</text><text x="393" y="190">trajectories &amp; observations</text><text x="769" y="190">tests &amp; evidence</text></g>
+</svg>
